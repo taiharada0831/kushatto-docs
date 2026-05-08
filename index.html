@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>くしゃっと</title>
+  <meta name="description" content="平成の教室で丸めた紙が回るような、匿名・一方向の交換日記アプリ">
+  <style>
+    :root {
+      --bg: #FAF5E8;
+      --paper: #FFFCF3;
+      --ink: #2A4170;
+      --rule: #D9D2BC;
+      --pencil: #8A7E63;
+      --pink: #E07AA8;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: #2A2A2A;
+      font-family: "Hiragino Maru Gothic ProN", "Yu Gothic UI", "Yu Gothic", "Meiryo", sans-serif;
+      line-height: 1.85;
+      -webkit-font-smoothing: antialiased;
+      padding: 48px 16px 64px;
+    }
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 14px;
+      padding: 44px 28px 36px;
+      box-shadow: 0 4px 22px rgba(0, 0, 0, 0.05);
+      text-align: center;
+    }
+    h1 {
+      font-size: 32px;
+      color: var(--ink);
+      margin: 0 0 6px;
+      letter-spacing: 0.04em;
+    }
+    .tagline {
+      color: var(--pencil);
+      font-size: 14px;
+      margin: 0 0 28px;
+    }
+    .desc {
+      text-align: left;
+      font-size: 14.5px;
+      color: #2A2A2A;
+      margin: 0 auto 28px;
+      max-width: 520px;
+    }
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-width: 360px;
+      margin: 0 auto;
+    }
+    .links a {
+      display: block;
+      padding: 12px 16px;
+      background: #FFFFFF;
+      border: 1px solid var(--rule);
+      border-radius: 10px;
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 14.5px;
+      transition: background 0.15s;
+    }
+    .links a:hover { background: #FAF5E8; }
+    .meta {
+      margin-top: 32px;
+      font-size: 12.5px;
+      color: var(--pencil);
+    }
+    footer {
+      max-width: 640px;
+      margin: 24px auto 0;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--pencil);
+    }
+    @media (max-width: 480px) {
+      body { padding: 24px 12px 48px; }
+      main { padding: 32px 20px 28px; }
+      h1 { font-size: 26px; }
+      .desc { font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>くしゃっと</h1>
+    <p class="tagline">平成の教室で 丸めた紙が 回るように</p>
+    <p class="desc">
+      ひとりごとを 150 字に丸めて、知らない誰かの机へそっと回す。
+      朝のホームルームから 夕方のホームルームへ、
+      シールを集めながら 7 日間の旅をして、ひきだしに帰ってくる。
+      平成のあの教室の温度を、いまの手のひらに。
+    </p>
+    <div class="links">
+      <a href="./privacy.html">プライバシーポリシー</a>
+      <a href="./terms.html">利用規約</a>
+    </div>
+    <p class="meta">
+      お問い合わせ: <a href="mailto:tai.harada0831@gmail.com" style="color:inherit;">tai.harada0831@gmail.com</a>
+    </p>
+  </main>
+  <footer>© 2026 原田大幹</footer>
+</body>
+</html>

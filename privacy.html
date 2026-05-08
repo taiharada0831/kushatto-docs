@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>くしゃっと プライバシーポリシー</title>
+  <meta name="description" content="スマートフォンアプリ「くしゃっと」のプライバシーポリシー">
+  <style>
+    :root {
+      --bg: #FAF5E8;
+      --paper: #FFFCF3;
+      --ink: #2A4170;
+      --rule: #D9D2BC;
+      --pencil: #8A7E63;
+      --link: #2A4170;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: #2A2A2A;
+      font-family: "Hiragino Maru Gothic ProN", "Yu Gothic UI", "Yu Gothic", "Meiryo", sans-serif;
+      line-height: 1.85;
+      -webkit-font-smoothing: antialiased;
+      padding: 32px 16px 64px;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 12px;
+      padding: 36px 28px 48px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    }
+    h1 {
+      font-size: 22px;
+      color: var(--ink);
+      margin: 0 0 12px;
+      letter-spacing: 0.02em;
+    }
+    h2 {
+      font-size: 15px;
+      color: var(--ink);
+      margin: 28px 0 6px;
+      padding-top: 4px;
+      border-top: 1px dashed var(--rule);
+      padding-top: 18px;
+    }
+    h2:first-of-type { border-top: none; padding-top: 0; }
+    p, ul { margin: 0 0 0; }
+    p { font-size: 14.5px; }
+    ul { padding-left: 1.4em; font-size: 14.5px; }
+    ul li { margin-bottom: 2px; }
+    a { color: var(--link); }
+    .lead { font-size: 14.5px; margin-bottom: 12px; }
+    .meta {
+      margin-top: 24px;
+      font-size: 12.5px;
+      color: var(--pencil);
+    }
+    nav.back {
+      max-width: 720px;
+      margin: 0 auto 12px;
+      font-size: 13px;
+    }
+    nav.back a { color: var(--ink); text-decoration: none; }
+    @media (max-width: 480px) {
+      body { padding: 16px 12px 48px; }
+      main { padding: 24px 18px 36px; }
+      h1 { font-size: 19px; }
+      h2 { font-size: 14px; margin-top: 22px; padding-top: 14px; }
+      p, ul { font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="back"><a href="./">← くしゃっと トップ</a></nav>
+  <main>
+    <h1>くしゃっと プライバシーポリシー</h1>
+    <p class="lead">
+      原田大幹（以下「当方」）は、スマートフォンアプリ「くしゃっと」（以下「本アプリ」）における利用者の情報の取り扱いについて、以下のとおりプライバシーポリシー（以下「本ポリシー」）を定めます。
+    </p>
+
+    <h2>1. 取得する情報</h2>
+    <p>当方は本アプリの提供にあたり、以下の情報を取得します。</p>
+    <ul>
+      <li>匿名認証ID（Firebase Anonymous Auth が発行する識別子）</li>
+      <li>利用者が決定したニックネーム（最大12文字）</li>
+      <li>利用者が投稿した日記本文・お題ID・投稿日時</li>
+      <li>「おはなしリレー」で投稿されたページ本文・お題ワード・投稿日時</li>
+      <li>利用者が貼ったシール、通報の履歴、保存・削除等の操作履歴</li>
+      <li>所持シール、コイン残高、ガチャ履歴、実績バッジの達成状況</li>
+      <li>送受信した手紙の通数、配信ウィンドウ、最終操作日時 等の利用統計</li>
+      <li>プッシュ通知の送信先となる端末トークン（FCMトークン）</li>
+      <li>サーバ側のアクセスログ（Cloud Functions のログ、接続日時等）</li>
+      <li>広告配信のために広告SDKが取得する情報（後述「7. 広告」を参照）</li>
+    </ul>
+
+    <h2>2. 取得しない情報</h2>
+    <p>当方は、以下の情報を取得しません。</p>
+    <ul>
+      <li>氏名、住所、生年月日</li>
+      <li>メールアドレス、電話番号</li>
+      <li>SNSアカウント、連絡帳</li>
+      <li>位置情報、写真、カメラ・マイク</li>
+      <li>端末内に保存している他のアプリのデータ</li>
+    </ul>
+
+    <h2>3. 利用目的</h2>
+    <p>取得した情報は、以下の目的のためにのみ利用します。</p>
+    <ul>
+      <li>本アプリの提供（日記・おはなしリレーの配信および循環、シール帳の保存等）</li>
+      <li>プッシュ通知の送信</li>
+      <li>不適切な投稿のモデレーションおよび安全な運営</li>
+      <li>コイン・ガチャ・実績バッジ機能の運営</li>
+      <li>広告の表示およびリワード広告の効果測定</li>
+      <li>障害対応および不正利用対策</li>
+      <li>本アプリの改善（統計情報としての分析）</li>
+    </ul>
+
+    <h2>4. 端末内のみに保存される情報</h2>
+    <p>以下の情報は、サーバには送信されず、利用者の端末内（SharedPreferences）にのみ保存されます。</p>
+    <ul>
+      <li>シール帳における各シールの配置（位置・回転・大きさ・ページ・背景）</li>
+      <li>チュートリアル完了状態、最終既読の手紙ID、音量設定、通知設定 など</li>
+    </ul>
+
+    <h2>5. 第三者への情報提供および外部サービス</h2>
+    <p>
+      当方は、利用者の事前の同意なく、取得した情報を第三者に提供しません。ただし、法令に基づく場合、または利用者もしくは第三者の生命・身体・財産の保護のために必要であって本人の同意を得ることが困難な場合は、この限りではありません。
+    </p>
+    <p>
+      本アプリは、以下の外部サービスを利用してデータを処理・保存しています。これらの提供元におけるデータの取り扱いは、各社のプライバシーポリシーに従います。
+    </p>
+
+    <h2>6. Firebase / Google Cloud</h2>
+    <p>本アプリは、認証・データベース・サーバ処理・通知配信のため、Google LLC（米国）が提供する以下のサービスを利用します。</p>
+    <ul>
+      <li>Firebase Authentication（匿名認証）</li>
+      <li>Cloud Firestore（投稿・ユーザーデータの保存）</li>
+      <li>Cloud Functions for Firebase（サーバ処理）</li>
+      <li>Firebase Cloud Messaging（プッシュ通知）</li>
+    </ul>
+    <p>取得した情報は、Google の運営するサーバ（米国を含む海外を含みます）において処理・保存されます。<br>
+      Google のプライバシーポリシー: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>
+    </p>
+
+    <h2>7. 広告（Google AdMob）</h2>
+    <p>本アプリは、Google AdMob（提供: Google LLC、米国）を通じて広告を配信します。広告SDKは、広告の最適化のため以下のような情報を自動的に取得する場合があります。</p>
+    <ul>
+      <li>広告識別子（IDFA / Android 広告ID）</li>
+      <li>端末情報（OSバージョン、機種、言語、地域等）</li>
+      <li>IPアドレス、おおよその位置（IPベース）</li>
+      <li>広告の表示・クリック・視聴完了の履歴</li>
+    </ul>
+    <p>
+      これらは Google において広告の最適化、不正クリック検出、効果測定等に利用されます。利用者は、端末の設定（iOS: 設定 &gt; プライバシーとセキュリティ &gt; トラッキング、Android: 設定 &gt; プライバシー &gt; 広告）から、広告のパーソナライズや広告IDのリセットを管理できます。
+    </p>
+    <p>
+      Google が広告において収集する情報の取り扱いについては、以下のリンクをご参照ください。
+    </p>
+    <ul>
+      <li>Google パートナーが利用するデータ: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a></li>
+      <li>AdMob と AdSense の利用方法: <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">https://support.google.com/admob/answer/6128543</a></li>
+    </ul>
+
+    <h2>8. 投稿モデレーション（OpenAI）</h2>
+    <p>
+      当方は、投稿される日記本文・おはなしリレーの本文・ニックネームについて不適切な内容を機械的に検査するため、OpenAI（提供: OpenAI, L.L.C.、米国）が提供する Moderation API へ当該テキストを送信します。
+    </p>
+    <ul>
+      <li>送信対象: 投稿テキストおよびニックネーム文字列</li>
+      <li>送信されない情報: 投稿者の識別子、IPアドレス、その他のメタ情報</li>
+      <li>OpenAI のプライバシーポリシー: <a href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener">https://openai.com/policies/privacy-policy</a></li>
+    </ul>
+
+    <h2>9. 海外への情報移転</h2>
+    <p>
+      前2項のとおり、本アプリでは取得した情報の一部が米国を含む海外のデータセンターに保存・処理されます。個人情報保護法に基づく必要な保護措置は、各サービス提供者の標準契約および認証等によって担保されます。
+    </p>
+
+    <h2>10. 投稿内容の取り扱い</h2>
+    <ul>
+      <li>投稿された日記は、配信ロジックにより最大7日間、または一定数の通報に達するまで保持され、その後は書き手の「ひきだし」に保存されます。</li>
+      <li>通報により非公開とした投稿の本文は、運営上の判断により削除する場合があります。</li>
+      <li>「ひきだし」に保存された手紙は、「保存」操作をしない限り、戻ってから30日経過後に自動的に削除されます。</li>
+      <li>「おはなしリレー」で完成したお話は、参加者全員のひきだしに届きます。</li>
+    </ul>
+
+    <h2>11. 保存期間</h2>
+    <ul>
+      <li>利用者の認証アカウントおよびユーザー情報は、退会するまで保持します。</li>
+      <li>退会時、当該ユーザー情報および Firebase Authentication アカウントは即時削除されます。</li>
+      <li>既に旅に出ている日記は、ニックネームのみ残った状態で他者の手元に残る場合があります。</li>
+      <li>サーバアクセスログおよび広告SDKが取得する情報は、Google Cloud / Firebase / AdMob の定めるポリシーに従って一定期間保存され、その後削除されます。</li>
+    </ul>
+
+    <h2>12. 利用者の権利</h2>
+    <p>利用者は、いつでも以下の操作を行うことができます。</p>
+    <ul>
+      <li>自分のアカウントとデータの削除（設定画面の「退会する」より）</li>
+      <li>通知の有効・無効の切り替え（設定画面より）</li>
+      <li>端末の OS 設定による広告パーソナライズの管理</li>
+    </ul>
+    <p>上記以外の保有個人データの開示・訂正・利用停止等のご要望は、末尾のお問い合わせ先までご連絡ください。</p>
+
+    <h2>13. 未成年の利用について</h2>
+    <p>
+      本アプリは満17歳以上の利用を前提としています。これより低年齢の方の利用が判明した場合、当該アカウントを削除する場合があります。保護者の方が、お子様の利用に気付かれた場合は、末尾のお問い合わせ先までご連絡ください。
+    </p>
+
+    <h2>14. 安全管理措置</h2>
+    <p>
+      当方は、取得した情報の漏えい、滅失、毀損の防止のため、アクセス権限の最小化、Firestore セキュリティルールによるアクセス制御、通信の暗号化（HTTPS）等、合理的かつ適切な安全管理措置を講じます。
+    </p>
+
+    <h2>15. 本ポリシーの変更</h2>
+    <p>当方は、必要に応じて本ポリシーを変更することができます。重要な変更は本アプリ内でお知らせします。</p>
+
+    <h2>16. お問い合わせ</h2>
+    <p>本ポリシーまたは情報の取り扱いに関するお問い合わせは、下記までお願いいたします。</p>
+    <p>
+      原田大幹<br>
+      <a href="mailto:tai.harada0831@gmail.com">tai.harada0831@gmail.com</a>
+    </p>
+
+    <p class="meta">
+      制定日: 2026-04-28<br>
+      最終改定日: 2026-05-08
+    </p>
+  </main>
+</body>
+</html>
